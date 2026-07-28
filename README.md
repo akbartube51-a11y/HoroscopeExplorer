@@ -11,8 +11,7 @@ Unlock high-fidelity calculations, charts, and processing engines locally on you
 
 You can download the setup package directly from the link below:
 
-* **[📥 Download Setup.zip (Direct Link)](https://github.com/akbartube51-a11y/HoroscopeExplorer/raw/main/setup.zip)**
-* **[📥 Download Update.zip](https://github.com/akbartube51-a11y/HoroscopeExplorer/raw/main/update.zip)**
+* **[📥 Download (Direct Link)](https://github.com/akbartube51-a11y/HoroscopeExplorer/raw/main/HoroscopeExplorerPro.exe)**
 
 ---
 
